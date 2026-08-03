@@ -1,0 +1,30 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Resultados (canciones separadas / convertidas)
+separated/
+RVC Voices /
+
+# Archivos de audio
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.opus
+*.ogg
+*.aac
+
+# IDE y SO
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

@@ -220,7 +220,7 @@ def separate_audio(
         "--segment", str(segment),
         "--overlap", str(overlap),
         "--clip-mode", clip_mode,
-        "--mp3", "--mp3-bitrate", str(mp3_bitrate),
+        # "--mp3", "--mp3-bitrate", str(mp3_bitrate),  # WAV por defecto (sin pérdida)
     ]
 
     if device == "auto":
